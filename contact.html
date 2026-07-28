@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — BridgeWay Foundation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .page-hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      padding: 140px 0 80px;
+      text-align: center;
+    }
+    .page-hero .section-eyebrow { color: var(--amber); }
+    .page-hero .section-title { color: var(--white); margin-bottom: 20px; }
+    .page-hero p { color: rgba(255,255,255,.75); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+
+    .contact-section { background: var(--warm-white); }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .contact-info { display: flex; flex-direction: column; gap: 28px; }
+    .contact-info-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--gray-100);
+    }
+    .contact-info-card .icon { font-size: 1.8rem; margin-bottom: 12px; display: block; }
+    .contact-info-card h4 { font-size: 0.9rem; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+    .contact-info-card p { font-size: 0.9rem; color: var(--gray-500); line-height: 1.6; }
+    .contact-info-card a { color: var(--blue); font-weight: 600; }
+
+    .contact-form-wrap {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 48px 40px;
+      box-shadow: var(--shadow-md);
+    }
+    .contact-form-wrap h3 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .contact-form-wrap > p {
+      color: var(--gray-500);
+      font-size: 0.92rem;
+      margin-bottom: 32px;
+    }
+
+    .form-group { margin-bottom: 20px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--gray-700);
+      margin-bottom: 6px;
+      letter-spacing: 0.03em;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1.5px solid var(--gray-300);
+      border-radius: var(--radius);
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--gray-900);
+      background: var(--white);
+      transition: border-color var(--transition);
+      outline: none;
+    }
+    input:focus, textarea:focus, select:focus {
+      border-color: var(--blue);
+    }
+    textarea { resize: vertical; min-height: 140px; }
+    .form-submit { margin-top: 8px; }
+    .form-submit .btn { width: 100%; justify-content: center; }
+
+    @media (max-width: 900px) {
+      .contact-grid { grid-template-columns: 1fr; }
+      .contact-form-wrap { padding: 32px 24px; }
+    }
+    @media (max-width: 600px) {
+      .form-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="nav-wrapper">
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-bridge">Bridge</span><span class="logo-way">Way</span>
+        <span class="logo-foundation">Foundation</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="mission.html">Mission</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="board.html">Board</a></li>
+        <li><a href="impact.html">Impact</a></li>
+        <li><a href="donate.html">Donate Supplies</a></li>
+        <li><a href="contact.html" class="active nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-eyebrow">Reach Out</p>
+      <h1 class="section-title">Contact Us</h1>
+      <p>Whether you want to volunteer, donate, partner with us, or just say hello — we'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <section class="contact-section section">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <div class="contact-info-card">
+          <span class="icon">📧</span>
+          <h4>Email Us</h4>
+          <p>The best way to reach us. We typically respond within 24–48 hours.</p>
+          <p><a href="mailto:bridgewayfoundationwa@gmail.com">bridgewayfoundationwa@gmail.com</a></p>
+        </div>
+        <div class="contact-info-card">
+          <span class="icon">🤝</span>
+          <h4>Volunteer</h4>
+          <p>Interested in joining an outreach event or helping with logistics? Reach out and we'll get you connected.</p>
+        </div>
+        <div class="contact-info-card">
+          <span class="icon">🎒</span>
+          <h4>Donate Supplies</h4>
+          <p>Contact us to arrange a drop-off for clothing, hygiene items, or other supplies.</p>
+          <p><a href="donate.html">See our full needs list →</a></p>
+        </div>
+        <div class="contact-info-card">
+          <span class="icon">🌐</span>
+          <h4>Follow Along</h4>
+          <p>Stay updated on our events and impact on social media.</p>
+          <div class="social-links" style="margin-top:12px;">
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="Twitter">Twitter</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <h3>Send Us a Message</h3>
+        <p>Fill out the form and we'll get back to you as soon as possible.</p>
+        <form action="mailto:bridgewayfoundationwa@gmail.com" method="GET" enctype="text/plain">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first-name">First Name</label>
+              <input type="text" id="first-name" name="first-name" placeholder="Jane" required />
+            </div>
+            <div class="form-group">
+              <label for="last-name">Last Name</label>
+              <input type="text" id="last-name" name="last-name" placeholder="Doe" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">What's this about?</label>
+            <select id="subject" name="subject">
+              <option value="volunteer">I want to volunteer</option>
+              <option value="donate">I want to donate supplies</option>
+              <option value="partner">Partnership opportunity</option>
+              <option value="general">General question</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="body" placeholder="Tell us a bit about yourself and how you'd like to get involved..."></textarea>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-bridge">Bridge</span><span class="logo-way">Way</span>
+        <span class="logo-foundation">Foundation</span>
+        <p>Supporting our neighbors with dignity, consistency, and community connection.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="mission.html">Mission</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="board.html">Board</a></li>
+          <li><a href="impact.html">Impact</a></li>
+          <li><a href="donate.html">Donate Supplies</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Connect</h4>
+        <p>📧 <a href="mailto:bridgewayfoundationwa@gmail.com">bridgewayfoundationwa@gmail.com</a></p>
+        <p>🌐 www.bridgeway-foundation.net</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Twitter">Twitter</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2026 BridgeWay Foundation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

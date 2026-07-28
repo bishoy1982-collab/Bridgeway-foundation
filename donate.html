@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Donate Supplies — BridgeWay Foundation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .page-hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      padding: 140px 0 80px;
+      text-align: center;
+    }
+    .page-hero .section-eyebrow { color: var(--amber); }
+    .page-hero .section-title { color: var(--white); margin-bottom: 20px; }
+    .page-hero p { color: rgba(255,255,255,.75); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+
+    .needs-section { background: var(--warm-white); }
+    .needs-categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      margin-top: 48px;
+    }
+    .needs-category {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--gray-100);
+    }
+    .needs-category .cat-icon {
+      font-size: 2rem;
+      margin-bottom: 16px;
+      display: block;
+    }
+    .needs-category h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 16px;
+    }
+    .needs-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .needs-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: var(--gray-700);
+    }
+    .needs-list li::before {
+      content: '✓';
+      font-weight: 700;
+      color: var(--amber);
+      flex-shrink: 0;
+    }
+
+    .how-to-donate { background: var(--white); }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      margin-top: 48px;
+      counter-reset: step;
+    }
+    .step-card {
+      text-align: center;
+      padding: 36px 24px;
+      background: var(--warm-white);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--gray-100);
+    }
+    .step-number {
+      width: 52px;
+      height: 52px;
+      background: var(--amber);
+      color: var(--navy);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.2rem;
+      margin: 0 auto 20px;
+    }
+    .step-card h3 { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+    .step-card p { font-size: 0.9rem; color: var(--gray-500); line-height: 1.65; }
+
+    .dropoff-section { background: var(--warm-white); }
+    .dropoff-card {
+      max-width: 680px;
+      margin: 48px auto 0;
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 48px 40px;
+      box-shadow: var(--shadow-md);
+      text-align: center;
+    }
+    .dropoff-card h3 { font-size: 1.3rem; font-weight: 700; color: var(--navy); margin-bottom: 12px; }
+    .dropoff-card p { color: var(--gray-500); margin-bottom: 8px; font-size: 0.95rem; }
+    .dropoff-card .email-link {
+      display: inline-block;
+      margin-top: 20px;
+      font-weight: 700;
+      color: var(--blue);
+      font-size: 1rem;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="nav-wrapper">
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-bridge">Bridge</span><span class="logo-way">Way</span>
+        <span class="logo-foundation">Foundation</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="mission.html">Mission</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="board.html">Board</a></li>
+        <li><a href="impact.html">Impact</a></li>
+        <li><a href="donate.html" class="active">Donate Supplies</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-eyebrow">Give What You Can</p>
+      <h1 class="section-title">Donate Supplies</h1>
+      <p>Your donated items go directly into care packs and clothing distributions that reach people in our community who need them most.</p>
+    </div>
+  </section>
+
+  <section class="needs-section section">
+    <div class="container">
+      <p class="section-eyebrow">Most Needed</p>
+      <h2 class="section-title">What We're Looking For</h2>
+      <div class="needs-categories">
+        <div class="needs-category">
+          <span class="cat-icon">🧴</span>
+          <h3>Hygiene Items</h3>
+          <ul class="needs-list">
+            <li>Toothbrushes & toothpaste</li>
+            <li>Soap & body wash</li>
+            <li>Shampoo & conditioner</li>
+            <li>Deodorant</li>
+            <li>Feminine hygiene products</li>
+            <li>Hand sanitizer</li>
+            <li>Razors & shaving cream</li>
+          </ul>
+        </div>
+        <div class="needs-category">
+          <span class="cat-icon">👕</span>
+          <h3>Clothing</h3>
+          <ul class="needs-list">
+            <li>Coats & jackets (all sizes)</li>
+            <li>Socks (new, any size)</li>
+            <li>Gloves & hats</li>
+            <li>Shoes (gently used)</li>
+            <li>T-shirts & hoodies</li>
+            <li>Pants & jeans</li>
+            <li>Warm underlayers</li>
+          </ul>
+        </div>
+        <div class="needs-category">
+          <span class="cat-icon">🥫</span>
+          <h3>Food & Snacks</h3>
+          <ul class="needs-list">
+            <li>Granola bars & protein bars</li>
+            <li>Peanut butter crackers</li>
+            <li>Trail mix & nuts</li>
+            <li>Canned goods with pull tabs</li>
+            <li>Instant oatmeal packets</li>
+            <li>Water bottles</li>
+            <li>Juice boxes</li>
+          </ul>
+        </div>
+        <div class="needs-category">
+          <span class="cat-icon">🌧️</span>
+          <h3>Comfort & Utility</h3>
+          <ul class="needs-list">
+            <li>Blankets & sleeping bags</li>
+            <li>Ponchos & rain gear</li>
+            <li>Backpacks & tote bags</li>
+            <li>Sunscreen</li>
+            <li>Lip balm</li>
+            <li>Band-aids & first aid</li>
+            <li>Bus passes or gift cards</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-to-donate section">
+    <div class="container">
+      <p class="section-eyebrow">Simple Steps</p>
+      <h2 class="section-title" style="text-align:center;">How to Donate</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Gather Your Items</h3>
+          <p>Collect any new or gently used items from the list above. Every little bit helps — even a single pair of socks makes a difference.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Contact Us</h3>
+          <p>Email us at bridgewayfoundationwa@gmail.com to arrange a drop-off time and location that works for you.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Drop Off Your Donation</h3>
+          <p>Bring your items to the agreed location. We'll make sure everything goes directly into our next outreach event.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <h3>We Do the Rest</h3>
+          <p>Our volunteers sort, pack, and distribute your donated items to individuals in need during our outreach events.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dropoff-section section">
+    <div class="container">
+      <p class="section-eyebrow" style="text-align:center;">Ready to Give?</p>
+      <h2 class="section-title" style="text-align:center;">Get in Touch to Donate</h2>
+      <div class="dropoff-card">
+        <h3>Schedule a Drop-Off</h3>
+        <p>Reach out and we'll coordinate a convenient time and location to collect your donation.</p>
+        <p>We accept donations year-round — no need to wait for a specific campaign or event.</p>
+        <a href="mailto:bridgewayfoundationwa@gmail.com" class="email-link">bridgewayfoundationwa@gmail.com</a>
+        <br /><br />
+        <a href="contact.html" class="btn btn-primary">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-bridge">Bridge</span><span class="logo-way">Way</span>
+        <span class="logo-foundation">Foundation</span>
+        <p>Supporting our neighbors with dignity, consistency, and community connection.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="mission.html">Mission</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="board.html">Board</a></li>
+          <li><a href="impact.html">Impact</a></li>
+          <li><a href="donate.html">Donate Supplies</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Connect</h4>
+        <p>📧 <a href="mailto:bridgewayfoundationwa@gmail.com">bridgewayfoundationwa@gmail.com</a></p>
+        <p>🌐 www.bridgeway-foundation.net</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Twitter">Twitter</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2026 BridgeWay Foundation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

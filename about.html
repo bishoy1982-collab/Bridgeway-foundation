@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — BridgeWay Foundation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .page-hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      padding: 140px 0 80px;
+      text-align: center;
+    }
+    .page-hero .section-eyebrow { color: var(--amber); }
+    .page-hero .section-title { color: var(--white); margin-bottom: 20px; }
+    .page-hero p { color: rgba(255,255,255,.75); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+
+    .story-section { background: var(--white); }
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .story-image-placeholder {
+      background: var(--gray-100);
+      border-radius: var(--radius-lg);
+      height: 460px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: var(--gray-500);
+      font-size: 0.9rem;
+      border: 2px dashed var(--gray-300);
+    }
+    .story-image-placeholder span { font-size: 3rem; }
+    .story-text p {
+      color: var(--gray-700);
+      font-size: 0.97rem;
+      line-height: 1.75;
+      margin-bottom: 18px;
+    }
+
+    .how-section { background: var(--warm-white); }
+    .how-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      margin-top: 48px;
+    }
+    .how-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 36px 28px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--gray-100);
+    }
+    .how-card .icon {
+      font-size: 2.2rem;
+      margin-bottom: 16px;
+      display: block;
+    }
+    .how-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+    .how-card p { color: var(--gray-500); font-size: 0.92rem; line-height: 1.65; }
+
+    @media (max-width: 900px) {
+      .story-grid { grid-template-columns: 1fr; gap: 40px; }
+      .story-image-placeholder { height: 280px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="nav-wrapper">
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-bridge">Bridge</span><span class="logo-way">Way</span>
+        <span class="logo-foundation">Foundation</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="mission.html">Mission</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+        <li><a href="board.html">Board</a></li>
+        <li><a href="impact.html">Impact</a></li>
+        <li><a href="donate.html">Donate Supplies</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-eyebrow">Our Story</p>
+      <h1 class="section-title">About BridgeWay Foundation</h1>
+      <p>A student-led organization built on the belief that meaningful change starts in your own community.</p>
+    </div>
+  </section>
+
+  <section class="story-section section">
+    <div class="container story-grid">
+      <div class="story-image-placeholder">
+        <span>📸</span>
+        <p>Add your team photo here</p>
+      </div>
+      <div class="story-text">
+        <p class="section-eyebrow">How We Started</p>
+        <h2 class="section-title">Born From a Simple Belief</h2>
+        <p>BridgeWay Foundation was founded by students who looked around their community and decided that waiting for someone else to act wasn't an option. We started with a handful of care packs and a determination to show up — and that's exactly what we've done.</p>
+        <p>From our very first outreach event, we knew that supplies alone weren't enough. What people experiencing homelessness often need just as much as food and clothing is to feel seen — to have someone stop, make eye contact, and say "I see you, and you matter."</p>
+        <p>We organize every event ourselves. We plan the logistics, pack the bags, coordinate the volunteers, and show up every single time. Because we believe that showing up consistently is what turns outreach into relationship — and relationship into real community change.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-section section">
+    <div class="container">
+      <p class="section-eyebrow">What We Do</p>
+      <h2 class="section-title">How We Serve</h2>
+      <div class="how-grid">
+        <div class="how-card">
+          <span class="icon">🎒</span>
+          <h3>Assemble Care Packs</h3>
+          <p>We build and distribute care packs filled with essential hygiene items, snacks, socks, and comfort supplies at every outreach event.</p>
+        </div>
+        <div class="how-card">
+          <span class="icon">👕</span>
+          <h3>Collect & Deliver Clothing</h3>
+          <p>We run clothing drives throughout the year, collecting coats, shoes, and seasonal gear and delivering them directly to individuals in need.</p>
+        </div>
+        <div class="how-card">
+          <span class="icon">🤝</span>
+          <h3>Show Up Consistently</h3>
+          <p>We don't just do one event and disappear. We plan regular outreach so the people we serve know they can count on us to return.</p>
+        </div>
+        <div class="how-card">
+          <span class="icon">💬</span>
+          <h3>Build Real Connections</h3>
+          <p>We sit and talk. We learn people's names. We listen to their stories. Because every person deserves to be more than a recipient — they deserve to be known.</p>
+        </div>
+        <div class="how-card">
+          <span class="icon">📣</span>
+          <h3>Raise Awareness</h3>
+          <p>We use our platform to educate our peers and community about homelessness — shifting the narrative from judgment to empathy and action.</p>
+        </div>
+        <div class="how-card">
+          <span class="icon">🌱</span>
+          <h3>Grow the Movement</h3>
+          <p>We recruit and train new volunteers, expand our network, and continuously improve our programs so we can serve more people, more effectively.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="impact-numbers">
+    <div class="container">
+      <p class="section-eyebrow light">By the Numbers</p>
+      <h2 class="section-title light">Our Impact So Far</h2>
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-number" data-target="200">0</span><span class="stat-plus">+</span>
+          <p class="stat-label">Care Packs Distributed</p>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="300">0</span><span class="stat-plus">+</span>
+          <p class="stat-label">Clothing Items Donated</p>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="15">0</span><span class="stat-plus">+</span>
+          <p class="stat-label">Outreach Events</p>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="50">0</span><span class="stat-plus">+</span>
+          <p class="stat-label">Volunteers Engaged</p>
+        </div>
+      </div>
+      <a href="impact.html" class="btn btn-light">See Full Impact</a>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Be Part of the Story</h2>
+      <p>Whether you volunteer, donate supplies, or spread the word — there's a place for you in this work.</p>
+      <div class="cta-actions">
+        <a href="donate.html" class="btn btn-primary">Donate Supplies</a>
+        <a href="contact.html" class="btn btn-outline-dark">Get Involved</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-bridge">Bridge</span><span class="logo-way">Way</span>
+        <span class="logo-foundation">Foundation</span>
+        <p>Supporting our neighbors with dignity, consistency, and community connection.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="mission.html">Mission</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="board.html">Board</a></li>
+          <li><a href="impact.html">Impact</a></li>
+          <li><a href="donate.html">Donate Supplies</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Connect</h4>
+        <p>📧 <a href="mailto:bridgewayfoundationwa@gmail.com">bridgewayfoundationwa@gmail.com</a></p>
+        <p>🌐 www.bridgeway-foundation.net</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Twitter">Twitter</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2026 BridgeWay Foundation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

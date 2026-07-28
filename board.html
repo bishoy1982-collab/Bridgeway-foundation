@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Board — BridgeWay Foundation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .page-hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      padding: 140px 0 80px;
+      text-align: center;
+    }
+    .page-hero .section-eyebrow { color: var(--amber); }
+    .page-hero .section-title { color: var(--white); margin-bottom: 20px; }
+    .page-hero p { color: rgba(255,255,255,.75); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+
+    .board-section { background: var(--warm-white); }
+    .board-full-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+      margin-top: 56px;
+    }
+    .board-full-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 40px 32px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--gray-100);
+      text-align: center;
+      transition: all var(--transition);
+    }
+    .board-full-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+    }
+    .board-full-avatar {
+      width: 96px;
+      height: 96px;
+      background: var(--gray-100);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.8rem;
+      margin: 0 auto 20px;
+      border: 3px solid var(--gray-300);
+    }
+    .board-full-card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .board-role {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--amber);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .board-full-card p {
+      color: var(--gray-500);
+      font-size: 0.9rem;
+      line-height: 1.7;
+    }
+
+    .advisors-section { background: var(--white); }
+    .advisor-list {
+      max-width: 700px;
+      margin: 48px auto 0;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .advisor-item {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      padding: 24px;
+      background: var(--warm-white);
+      border-radius: var(--radius);
+      border: 1px solid var(--gray-100);
+    }
+    .advisor-avatar {
+      flex-shrink: 0;
+      width: 56px;
+      height: 56px;
+      background: var(--gray-100);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      border: 2px solid var(--gray-300);
+    }
+    .advisor-item h4 { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+    .advisor-item .role { font-size: 0.8rem; font-weight: 600; color: var(--amber); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; display: block; }
+    .advisor-item p { color: var(--gray-500); font-size: 0.88rem; line-height: 1.6; }
+  </style>
+</head>
+<body>
+
+  <header class="nav-wrapper">
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-bridge">Bridge</span><span class="logo-way">Way</span>
+        <span class="logo-foundation">Foundation</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="mission.html">Mission</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="board.html" class="active">Board</a></li>
+        <li><a href="impact.html">Impact</a></li>
+        <li><a href="donate.html">Donate Supplies</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-eyebrow">Leadership</p>
+      <h1 class="section-title">Meet the Board</h1>
+      <p>Our student board drives every initiative — from planning outreach events to coordinating donations and engaging volunteers.</p>
+    </div>
+  </section>
+
+  <section class="board-section section">
+    <div class="container">
+      <p class="section-eyebrow">Executive Board</p>
+      <h2 class="section-title">The Team Behind the Work</h2>
+      <div class="board-full-grid">
+        <div class="board-full-card">
+          <div class="board-full-avatar">👤</div>
+          <h3>Board Member</h3>
+          <span class="board-role">President</span>
+          <p>Leads organizational strategy, oversees all outreach operations, and represents BridgeWay Foundation in the community. Passionate about social justice and student-led change.</p>
+        </div>
+        <div class="board-full-card">
+          <div class="board-full-avatar">👤</div>
+          <h3>Board Member</h3>
+          <span class="board-role">Vice President</span>
+          <p>Supports the President in all operations, leads volunteer coordination, and steps in to manage events when needed. Dedicated to ensuring every outreach runs smoothly.</p>
+        </div>
+        <div class="board-full-card">
+          <div class="board-full-avatar">👤</div>
+          <h3>Board Member</h3>
+          <span class="board-role">Secretary</span>
+          <p>Manages communications, keeps meeting records, and coordinates scheduling for events and board meetings. The organizational backbone of BridgeWay.</p>
+        </div>
+        <div class="board-full-card">
+          <div class="board-full-avatar">👤</div>
+          <h3>Board Member</h3>
+          <span class="board-role">Treasurer</span>
+          <p>Oversees all financial operations, tracks donations and expenditures, and ensures BridgeWay Foundation operates with full financial transparency and accountability.</p>
+        </div>
+        <div class="board-full-card">
+          <div class="board-full-avatar">👤</div>
+          <h3>Board Member</h3>
+          <span class="board-role">Outreach Coordinator</span>
+          <p>Plans and executes every outreach event — from location scouting to supply logistics. Ensures each event delivers maximum impact and a dignified experience.</p>
+        </div>
+        <div class="board-full-card">
+          <div class="board-full-avatar">👤</div>
+          <h3>Board Member</h3>
+          <span class="board-role">Community Relations</span>
+          <p>Builds and maintains relationships with local organizations, businesses, and community partners to expand BridgeWay's network and resources.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="advisors-section section">
+    <div class="container">
+      <p class="section-eyebrow">Guidance</p>
+      <h2 class="section-title" style="text-align:center;">Faculty Advisors</h2>
+      <div class="advisor-list">
+        <div class="advisor-item">
+          <div class="advisor-avatar">👤</div>
+          <div>
+            <h4>Faculty Advisor</h4>
+            <span class="role">Lead Advisor</span>
+            <p>Provides mentorship and guidance to the board, helps navigate organizational challenges, and advocates for BridgeWay within the school community.</p>
+          </div>
+        </div>
+        <div class="advisor-item">
+          <div class="advisor-avatar">👤</div>
+          <div>
+            <h4>Faculty Advisor</h4>
+            <span class="role">Community Advisor</span>
+            <p>Connects BridgeWay with local community resources and provides expertise in nonprofit operations and community service best practices.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Want to Join the Team?</h2>
+      <p>We're always looking for passionate students to get involved. Reach out to learn about volunteer and leadership opportunities.</p>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+        <a href="donate.html" class="btn btn-outline-dark">Donate Supplies</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-bridge">Bridge</span><span class="logo-way">Way</span>
+        <span class="logo-foundation">Foundation</span>
+        <p>Supporting our neighbors with dignity, consistency, and community connection.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="mission.html">Mission</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="board.html">Board</a></li>
+          <li><a href="impact.html">Impact</a></li>
+          <li><a href="donate.html">Donate Supplies</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Connect</h4>
+        <p>📧 <a href="mailto:bridgewayfoundationwa@gmail.com">bridgewayfoundationwa@gmail.com</a></p>
+        <p>🌐 www.bridgeway-foundation.net</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Twitter">Twitter</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2026 BridgeWay Foundation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
